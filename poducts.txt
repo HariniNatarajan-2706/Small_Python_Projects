@@ -1,0 +1,6 @@
+harini,500
+harish,1000
+harini parthiban,2000
+hari prasath,5000
+naveen,lakh
+kishanth,10000
